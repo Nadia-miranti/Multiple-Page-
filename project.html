@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiple Page Design</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+      --soft-rose: #F8E1E7;
+      --dusty-pink: #D8A7B1;
+      --charcoal: #2E2E2E;
+      --ivory: #FAF9F6;
+      --beige: #F5ECE3;
+      --pink: #F7A5A5;
+    }
+
+        body{
+            font-family: Arial, sans-serif;
+        }
+        section img {
+            position: relative;
+            top: 10px;
+            left: 5px;
+            width: 300px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        section a {
+            text-align: center;
+            margin-bottom: 10px;
+            color: var(--dusty-pink);
+            font-size: 20px;
+            text-decoration: none;
+        }
+
+        .wrapper{
+            margin: 150px auto;
+            width: 70%;
+        }
+        
+        .wrapper img{
+            max-width: 320px;
+            float: left;
+            border: 3px solid #F3D0D7;
+            border-radius: 10px;
+            margin-right: 15px;
+        }
+        
+
+        .text-box{
+            color: #F0A8D0;
+        }
+
+        .text-box a{
+            font-size: 42px;
+            color: var(--dusty-pink);
+            text-decoration: none;
+        }
+
+        .text-box p{
+            font-size: 16px;
+            color: var(--charcoal);
+        }
+
+        .wrapper a.button-link {
+            color: #fff;
+            background-color: var(--dusty-pink);
+            text-decoration: none;
+            padding: 6px 14px; /* lebih kecil dari sebelumnya */
+            border: none;
+            border-radius: 10px;
+            display: inline-block;
+            font-size: 14px; /* kecilin tulisan */
+            margin-top: 10px; /* kasih jarak dari paragraf */
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Nadia</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="project.html">Project</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- <section class="home">
+            <div class="container">
+                <h2>Selamat Datang di Halaman Web Kami</h2>
+                <p>Ini adalah contoh halaman web sederhana dengan HTML dan CSS. Halaman ini dibuat untuk tujuan pembelajaran.</p>
+                <a href="https://github.com/Nadia-miranti" class="cta-button">My Github</a>
+            </div>
+        </section> -->
+        <!-- <section id="about">
+            <div class="container">
+                <h3>Tentang Kami</h3>
+                <p>Kami adalah tim yang berdedikasi untuk menciptakan solusi web yang inovatif dan efisien. Fokus kami adalah pada kualitas dan kepuasan pelanggan.</p>
+            </div>
+        </section> -->
+
+        <section id="project">
+            <div class="container">
+                <h3>My Project</h3>
+                <div class="project-list">
+                    <div class="project-item">
+                        <a href="https://nadia-miranti.github.io/kalkulator-nadia/">Kalkulator Project</a>
+                        <img src="Screenshot 2025-08-03 144434.png" alt="">
+                        <p>The calculator project is a project that I worked on for the first time using JavaScript, CSS, and HTML</p>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://www.figma.com/proto/VTURt4ZPpKPKbqMR89eMNE/COLE-APP-by-Nadia?node-id=3-2&p=f&t=PNNctvfT6RvJnLu7-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A2">Figma Project</a>
+                        <img src="Screenshot 2025-08-24 111948.png" alt="">
+                        <p>This is a Figma app project that I made myself, I am still working on this project and it is not finished yet.</p>
+                    </div>
+                    <div class="project-item">
+                        <a href="https://nadia-miranti.github.io/One-page-design/">One Page Design</a>
+                        <img src="Screenshot 2025-08-26 110501.png" alt="">
+                        <p>This is a one-page project that I worked on myself, even though the appearance is not that good, I will try to make a one-page with a better appearance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="wrapper">
+            <img src="thumbnail.jpg" alt="thumbnail">
+            <div class="text-box">
+                <a href="https://youtu.be/Jc0qL2dZwCo?si=ruPYR8kyTEYjGaGF">Vidio Tutorial</a>
+                <p>In this video, I'll explain how to make your coding screenshots more aesthetic. Don't forget to watch it, thank you!</p>
+            </div>
+            <a href="https://youtu.be/Jc0qL2dZwCo?si=ruPYR8kyTEYjGaGF" class="button-link">Watch</a>
+        </div>
+
+    </main>
+
+    <div class="footer">
+        <p>Copyright &copy;2025. All rights reserved</p>
+    </div>
+</body>
+</html>

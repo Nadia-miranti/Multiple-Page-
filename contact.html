@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiple Page Design</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+      --soft-rose: #F8E1E7;
+      --dusty-pink: #D8A7B1;
+      --charcoal: #2E2E2E;
+      --ivory: #FAF9F6;
+      --beige: #F5ECE3;
+    }
+
+        body{
+            background-color: var(--ivory);
+        }
+
+
+        .container{
+            width: 80%;
+            margin: 50px auto;
+        }
+
+        .contact-box{
+            background: #fff;
+            display: flex;
+        }
+
+        .contact-left{
+            flex-basis: 60%;
+            padding: 40px 60px;
+            color: var(--dusty-pink);
+        }
+
+        .contact-right{
+            flex-basis: 60%;
+            padding: 40px;
+            background: var(--dusty-pink);
+            color: #fff;
+        }
+
+        .container p{
+            margin-bottom: 40px;
+        }
+
+        .input-row{
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .input-row .input-group{
+            flex-basis: 45%;
+        }
+
+        input{
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid var(--soft-rose);
+            outline: none;
+            padding-bottom: 5px;
+        }
+
+        textarea{
+            width: 100%;
+            border: 1px solid var(--soft-rose);
+            outline: none;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        label{
+            margin-bottom: 6px;
+            display: block;
+            
+        }
+
+        button{
+            background-color: var(--dusty-pink);
+            width: 100px;
+            border: none;
+            outline: none;
+            color: #fff;
+            height: 35px;
+            border-radius: 30px;
+            margin-top: 20px;
+            box-shadow: 0px 5px 15px 0px rgba(28, 0, 181, 0.3);
+        }
+
+        .contact-left h3{
+            color: var(--dusty-pink);
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        .contact-right h3{
+            color: #Fff;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        tr td:first-child{
+            padding-right: 20px;
+        }
+
+        tr tr{
+            padding-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Nadia</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="project.html">Project</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- <section class="home">
+            <div class="container">
+                <h2>Selamat Datang di Halaman Web Kami</h2>
+                <p>Ini adalah contoh halaman web sederhana dengan HTML dan CSS. Halaman ini dibuat untuk tujuan pembelajaran.</p>
+                <a href="https://github.com/Nadia-miranti" class="cta-button">My Github</a>
+            </div>
+        </section> -->
+        <!-- <section id="about">
+            <div class="container">
+                <h3>Tentang Kami</h3>
+                <p>Kami adalah tim yang berdedikasi untuk menciptakan solusi web yang inovatif dan efisien. Fokus kami adalah pada kualitas dan kepuasan pelanggan.</p>
+            </div>
+        </section> -->
+
+        <!-- <section id="project">
+            <div class="container">
+                <h3>My Project</h3>
+                <div class="project-list">
+                    <div class="project-item">
+                        <h4>Desain Web</h4>
+                        <p>Menciptakan desain web yang menarik dan responsif untuk berbagai perangkat.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>Pengembangan Aplikasi</h4>
+                        <p>Membangun aplikasi web fungsional dengan teknologi terbaru.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>SEO</h4>
+                        <p>Meningkatkan peringkat website Anda di mesin pencari seperti Google.</p>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+    </main>
+
+    <div class="container">
+        <h1>Connect With Me</h1>
+        <p>I would love to respond to your queries. feel free to get in touch with Me</p>
+        <div class="contact-box">
+            <div class="contact-left">
+                <h3>Sent your request</h3>
+                <form>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your Name">
+                        </div>
+                        <div class="input-group">
+                            <label>Phone</label>
+                            <input type="text" placeholder="+62">
+                        </div>
+                    </div>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="text" placeholder="youremail@gmail.com">
+                        </div>
+                        <div class="input-group">
+                            <label>Adress</label>
+                            <input type="text" placeholder="your adress">
+                        </div>
+                    </div>
+                    
+                    <label>Massage</label>
+                    <textarea rows="5" placeholder="Your Massage"></textarea>
+
+                    <button type="submit">Send</button>
+
+
+                </form>
+
+            </div>
+            <div class="contact-right">
+                <h3>Reach me</h3>
+
+                <table>
+                    <tr>
+                        <td>Email</td>
+                        <td>Nadiamiranti68@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td>Phone</td>
+                        <td>+62 851 5737 3153</td>
+                    </tr>
+                    <tr>
+                        <td>Address</td>
+                        <td>Villa mutiara serpong D4 no.16 pondok jagung timur, serpong utara, tangerang selatan, Banten.</td>
+                    </tr>
+
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d314.366515408136!2d106.67831507171059!3d-6.257908256831753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNsKwMTUnMjguNyJTIDEwNsKwNDAnNDIuMSJF!5e0!3m2!1sid!2sid!4v1756539895395!5m2!1sid!2sid" width="520" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </table>
+
+            </div>
+        </div>
+    </div>
+
+    
+
+    <div class="footer">
+        <p>Copyright &copy;2025. All rights reserved</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiple Page Design</title>
+    <link rel="stylesheet" href="style.css">
+
+<style>
+    :root {
+      --soft-rose: #F8E1E7;
+      --dusty-pink: #D8A7B1;
+      --charcoal: #2E2E2E;
+      --ivory: #FAF9F6;
+      --beige: #F5ECE3;
+      --pink: #F7A5A5;
+    }
+
+    .section{
+        background-color: var(--ivory);
+    }
+
+    .section_container{
+        min-height: 100vh;
+        max-width: 1200px;
+        margin: auto;
+        padding: 1rem;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4rem;
+    }
+
+    .content{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .subtitle{
+        letter-spacing: 2px;
+        color: var(--charcoal);
+        font-weight: 600;
+        margin-bottom: .5rem;
+    }
+
+      .title{
+        font-size: 2.5rem;
+        font-weight: 400;
+        line-height: 3rem;
+        color: var(--dusty-pink);
+        margin-bottom: 1rem;
+      }
+
+      .title span{
+        font-weight: 600;
+      }
+
+      .description{
+        line-height: 1.5rem;
+        color: var(--charcoal);
+        margin-bottom: 2rem;
+      }
+
+      .button-link {
+        text-decoration: none;
+      }
+
+      .button-link button {
+        all: unset;
+        font-size: 1rem;
+        font-weight: 600;
+        letter-spacing: 2px;
+        padding: 1rem 2rem;
+        border: 2px solid var(--beige);
+        border-radius: 10px;
+        transition: 0.3s;
+        cursor: pointer;
+        display: inline-block;
+        text-align: center;
+      }
+
+      .button-link .hire_me {
+        background-color: var(--dusty-pink);
+        color: #fff;
+      }
+
+      .button-link .hire_me:hover {
+        background-color: var(--pink);
+      }
+
+      .button-link .portofolio {
+        background-color: #fff;
+        color: var(--dusty-pink);
+      }
+
+      .button-link .portofolio:hover {
+        background-color: var(--pink);
+      }
+
+
+      .image{
+        display: grid;
+        place-items: center;
+      }
+
+      .image img{
+        width: min(25rem, 90%);
+        border-radius: 100%;
+      }
+
+      .container h3{
+        text-align: center;
+        font-size: 2rem;
+        margin-top: 20px;
+        color: var(--dusty-pink);
+      }
+
+      .skills h2{
+        font-weight: 400;
+        letter-spacing: 1px;
+        margin-top: 40px;
+        margin-bottom: 5px;
+        color: var(--charcoal);
+        font-size: 16px;
+      }
+
+      .progress-bar {
+        background-color: #808080;
+        width: 100%;
+        max-width: 600px;
+        height: 10px;
+        border-radius: 5px;
+        margin-bottom: 50px;
+    }
+
+
+      .progress-bar div{
+        height: 10px;
+        border-radius: 5px;
+        width: 50%;
+        background-color: var(--dusty-pink);
+      }
+
+      .progress-bar div span{
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        background: var(--soft-rose);
+        float: right;
+        margin-top: -15px;
+        margin-right: -20px;
+        color: var(--charcoal);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .html{
+        animation: html 1s linear forwards;
+      }
+
+      .css{
+        animation: css 1s linear forwards;
+      }
+
+      .javascript{
+        animation: javascript 1s linear forwards;
+      }
+
+      .figma{
+        animation: figma 1s linear forwards;
+      }
+
+      @keyframes html{
+        100%{
+            width: 80%;
+        }
+      }
+      @keyframes css{
+        100%{
+            width: 75%;
+        }
+      }
+      @keyframes javascript{
+        100%{
+            width: 40%;
+        }
+      }
+      @keyframes figma{
+        100%{
+            width: 70%;
+        }
+      }
+</style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Nadia</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="project.html">Project</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- <section class="home">
+            <div class="container">
+                <h2>Selamat Datang di Halaman Web Kami</h2>
+                <p>Ini adalah contoh halaman web sederhana dengan HTML dan CSS. Halaman ini dibuat untuk tujuan pembelajaran.</p>
+                <a href="https://github.com/Nadia-miranti" class="cta-button">My Github</a>
+            </div>
+        </section> -->
+        <section class="section">
+            <div class="section_container">
+                <div class="content">
+                    <p class="subtitle">HELLO</p>
+                    <h1 class="title">
+                        i'm <span>Nadia <br>a</span> Software Engineering Student
+                    </h1>
+                    <p class="description">
+                        Welcome to my web portofolio! i'm Nadia, a skilled and 
+                        creative web developer with a passion for creating beautiful, 
+                        responsive, and user-friendly website. i've worked on a variety of
+                        web project, UI/UX design, etc.
+                    </p>
+                    <div class="action_btns">
+                        <a href="https://github.com/Nadia-miranti" class="button-link"><button class="hire_me">Hire Me</button></a>
+                        <a href="https://docs.google.com/document/d/e/2PACX-1vRRrBKhYMe7SZRkRKKCUiU08CF0VVd0wczqJU1z9fBSGVzetqiKlAm7Haj0Gjy2iw/pub" class="button-link"><button class="portofolio">Portofolio</button></a>
+                    </div>
+
+                </div>
+                <div class="image">
+                    <img src="nadia img.jpg" alt="profile">
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <h3>My Skills</h3>
+            <div class="skills">
+                <h2>HTML</h2>
+                <div class="progress-bar">
+                    <div class="html"><span>80%</span></div>
+                </div>
+                <h2>CSS</h2>
+                <div class="progress-bar">
+                    <div class="css"><span>75%</span></div>
+                </div>
+                <h2>JavaScript</h2>
+                <div class="progress-bar">
+                    <div class="javascript"><span>40%</span></div>
+                </div>
+                <h2>Figma</h2>
+                <div class="progress-bar">
+                    <div class="figma"><span>70%</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- <section id="project">
+            <div class="container">
+                <h3>My Project</h3>
+                <div class="project-list">
+                    <div class="project-item">
+                        <h4>Desain Web</h4>
+                        <p>Menciptakan desain web yang menarik dan responsif untuk berbagai perangkat.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>Pengembangan Aplikasi</h4>
+                        <p>Membangun aplikasi web fungsional dengan teknologi terbaru.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>SEO</h4>
+                        <p>Meningkatkan peringkat website Anda di mesin pencari seperti Google.</p>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+    </main>
+
+    <div class="footer">
+        <p>Copyright &copy;2025. All rights reserved</p>
+    </div>
+</body>
+</html>

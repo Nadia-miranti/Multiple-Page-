@@ -1,0 +1,162 @@
+:root {
+      --soft-rose: #F8E1E7;
+      --dusty-pink: #D8A7B1;
+      --charcoal: #2E2E2E;
+      --ivory: #FAF9F6;
+      --beige: #F5ECE3;
+    }
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #fff;
+    color: var(--charcoal);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--charcoal);
+}
+
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: var(--soft-rose);
+    color: var(--charcoal);
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: var(--dusty-pink) 3px solid;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    color: var(--charcoal);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+header ul {
+    list-style: none;
+}
+
+header li {
+    display: inline;
+    padding: 0 20px;
+}
+/* Bagian Home */
+.home {
+    text-align: center;
+    padding: 100px 0;
+    background: var(--ivory);
+    color: var(--charcoal);
+}
+
+.home h1{
+    font-size: 4em;
+}
+
+.home h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.home p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    background: var(--dusty-pink);
+    color: var(--ivory);
+    padding: 10px 30px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+/* Bagian about dan project */
+section {
+    padding: 100px 0;
+    background-color: var(--ivory);
+}
+
+section h3 {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 3em;
+    color: var(--dusty-pink);
+}
+
+section h4 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--charcoal);
+}
+
+
+
+.project-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: center;
+}
+
+.project-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    flex: 1;
+}
+
+
+
+/* Responsif untuk layar kecil */
+@media(max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav ul {
+        padding-top: 10px;
+    }
+
+    header li {
+        display: block;
+        padding: 10px 0;
+    }
+
+    .project-list {
+        flex-direction: column;
+    }
+}
+
+.footer{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: var(--beige);
+    color: var(--dusty-pink);
+    text-align: center;
+}
